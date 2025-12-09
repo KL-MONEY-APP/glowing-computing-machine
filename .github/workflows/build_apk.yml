@@ -1,0 +1,7 @@
+KL-MONEY-APP/
+ ├── android_app/
+ │     ├── app/
+ │     └── ... (Android projekta fails)
+ └── .github/
+       └── workflows/
+             └── build_apk.yml
